@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Política de Privacidade — Extratus</title>
-<meta name="description" content="Política de privacidade do app Extratus.">
+<meta name="description" content="Política de privacidade do Extratus: dados financeiros ficam no aparelho; anúncios do Google AdMob.">
 <meta property="og:title" content="Política de Privacidade — Extratus">
 <meta property="og:description" content="Política de privacidade do app Extratus.">
 <meta name="theme-color" content="#14161c">
@@ -24,74 +24,54 @@
 </div></header>
 <main class="wrap legal">
 <h1>Política de Privacidade — Extratus</h1>
-<p><strong>Última atualização:</strong> Agosto de 2026</p>
-<p>O Extratus respeita a privacidade dos seus usuários. Esta política descreve como tratamos (ou não tratamos) seus dados.</p>
+<p><strong>Última atualização:</strong> 1º de dezembro de 2026</p>
+<p>Esta política explica quais dados o Extratus usa e por quê. O app é desenvolvido pela ES Studio.</p>
 <h2>1. Resumo</h2>
-<p><strong>O Extratus NÃO coleta, NÃO armazena e NÃO transmite dados pessoais ou financeiros para servidores externos.</strong> Todos os dados ficam exclusivamente no dispositivo do usuário.</p>
-<h2>2. Dados Armazenados Localmente</h2>
-<p>O App armazena no dispositivo do usuário:</p>
+<p>Seus dados financeiros (lançamentos, cartões, faturas e categorias) ficam <strong>somente no seu aparelho</strong>. O Extratus não tem cadastro, não pede senha de banco e não envia seus dados financeiros para nenhum servidor. A versão gratuita exibe anúncios do <strong>Google AdMob</strong>, que coleta alguns dados do aparelho para mostrar e medir os anúncios, como explicado na seção 4.</p>
+<h2>2. Dados guardados no seu aparelho</h2>
 <ul>
-<li>Lançamentos financeiros (receitas, despesas)</li>
-<li>Informações de cartões de crédito (nome, limites, faturas)</li>
+<li>Lançamentos financeiros (receitas e despesas)</li>
+<li>Cartões de crédito (nome, limite, dias de fechamento e vencimento, faturas)</li>
 <li>Categorias personalizadas</li>
-<li>Nome do perfil (opcional)</li>
-<li>Preferências do aplicativo</li>
+<li>Nome do perfil (opcional) e preferências do app</li>
 </ul>
-<p>Esses dados são armazenados usando AsyncStorage do dispositivo e <strong>nunca são enviados para servidores externos</strong>.</p>
-<h2>3. Dados que NÃO Coletamos</h2>
+<p>Esses dados nunca são enviados para a ES Studio nem para terceiros. Eles só saem do aparelho se você usar a função <strong>Exportar Dados</strong>, que gera um arquivo de backup que fica sob o seu controle.</p>
+<h2>3. O que o Extratus não coleta</h2>
 <ul>
-<li>Não coletamos dados bancários reais (senhas, tokens, números de conta)</li>
-<li>Não coletamos localização</li>
-<li>Não coletamos contatos</li>
-<li>Não coletamos fotos ou mídias (exceto se futuramente o usuário optar por anexar comprovantes)</li>
-<li>Não coletamos histórico de navegação</li>
-<li>Não coletamos identificadores de dispositivo para rastreamento</li>
+<li>Senhas, tokens ou dados de acesso a bancos</li>
+<li>Números de cartão ou de conta bancária</li>
+<li>Contatos, fotos, arquivos (exceto o backup que você escolher importar) ou histórico de navegação</li>
+<li>Localização precisa (GPS)</li>
 </ul>
-<h2>4. Compartilhamento de Dados</h2>
-<p>O Extratus <strong>NÃO compartilha</strong> dados do usuário com terceiros, parceiros comerciais, redes de publicidade ou qualquer outra entidade.</p>
-<p>A única forma de dados saírem do dispositivo é se o próprio usuário utilizar a função "Exportar Dados", que gera um arquivo JSON sob total controle do usuário.</p>
-<h2>5. Publicidade</h2>
+<h2>4. Anúncios (Google AdMob)</h2>
+<p>A versão gratuita mostra um banner no rodapé e, de vez em quando, um anúncio de tela cheia após ações como adicionar um cartão ou exportar um backup. Para isso, o Google pode coletar e tratar:</p>
 <ul>
-<li>A versão gratuita pode exibir anúncios fornecidos pelo Google AdMob.</li>
-<li>O Google AdMob pode coletar identificadores anônimos de publicidade do dispositivo conforme sua própria política de privacidade (<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>).</li>
-<li>O Extratus em si NÃO envia dados financeiros do usuário para redes de publicidade.</li>
-<li>Usuários da versão premium não visualizam anúncios.</li>
+<li>o ID de publicidade do aparelho e outros identificadores;</li>
+<li>localização aproximada, estimada pelo endereço IP;</li>
+<li>interações com os anúncios e informações de diagnóstico e falhas.</li>
+</ul>
+<p>Esses dados são usados para exibir anúncios, medir resultados, prevenir fraudes e, quando você permitir, personalizar anúncios. <strong>Nenhum dado financeiro seu é enviado para redes de publicidade.</strong> Em alguns países o app pede o seu consentimento antes. Você pode redefinir o ID de publicidade ou recusar anúncios personalizados nas configurações do Android. Saiba mais na <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">política do Google sobre dados de apps parceiros</a>.</p>
+<h2>5. Permissões</h2>
+<ul>
+<li><strong>Biometria:</strong> para desbloquear o app com digital ou rosto. A verificação é feita pelo próprio Android; o Extratus não recebe sua biometria.</li>
+<li><strong>Notificações:</strong> para avisar sobre fechamento e vencimento de faturas e contas pendentes. São agendadas no próprio aparelho.</li>
+<li><strong>Internet:</strong> usada apenas para carregar os anúncios. O controle financeiro funciona sem internet.</li>
 </ul>
 <h2>6. Segurança</h2>
-<ul>
-<li>Os dados são protegidos pela autenticação biométrica do dispositivo (fingerprint/face).</li>
-<li>O Extratus não implementa criptografia adicional sobre o AsyncStorage nativo.</li>
-<li>A segurança dos dados depende das configurações de segurança do próprio dispositivo do usuário (PIN, biometria, criptografia de disco).</li>
-</ul>
-<h2>7. Exclusão de Dados</h2>
-<p>O usuário pode excluir todos os seus dados a qualquer momento através de:</p>
-<ul>
-<li>Configurações → Limpar Dados (dentro do app)</li>
-<li>Desinstalação do aplicativo (remove todos os dados locais)</li>
-</ul>
-<h2>8. Crianças</h2>
-<p>O Extratus não é direcionado a menores de 18 anos. Não coletamos conscientemente informações de menores. Se tomarmos conhecimento de que dados de menor foram armazenados, providenciaremos a exclusão.</p>
-<h2>9. Alterações na Política</h2>
-<p>Podemos atualizar esta Política de Privacidade periodicamente. A versão mais recente estará sempre disponível no aplicativo e nesta página. O uso continuado após alterações constitui aceitação.</p>
-<h2>10. Seus Direitos (LGPD)</h2>
-<p>Conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:</p>
-<ul>
-<li>Confirmação da existência de tratamento de dados</li>
-<li>Acesso aos dados (disponível via função Exportar)</li>
-<li>Correção de dados (disponível via função Editar)</li>
-<li>Eliminação de dados (disponível via função Limpar Dados)</li>
-<li>Portabilidade (disponível via função Exportar JSON)</li>
-</ul>
-<p>Como o Extratus opera em modo offline-first sem coleta de dados em servidores, a maioria desses direitos é exercida diretamente pelo usuário dentro do aplicativo.</p>
+<p>Os dados ficam protegidos pela biometria do app e pelas proteções do próprio aparelho (bloqueio de tela e criptografia do Android). Recomendamos manter o bloqueio de tela ativo e fazer backups periódicos.</p>
+<h2>7. Exclusão de dados</h2>
+<p>Você pode apagar todos os seus dados a qualquer momento em <strong>Configurações › Limpar Dados</strong> ou desinstalando o app.</p>
+<h2>8. Idade</h2>
+<p>O Extratus é destinado a maiores de 18 anos.</p>
+<h2>9. Seus direitos (LGPD)</h2>
+<p>Conforme a Lei nº 13.709/2018, você pode confirmar, acessar, corrigir, excluir e levar seus dados para outro serviço. Como os dados financeiros ficam no seu aparelho, você exerce esses direitos direto no app (Editar, Exportar e Limpar Dados). Sobre os dados de anúncios, você pode gerenciar suas preferências na sua conta Google e nas configurações do Android. Dúvidas: es.suporte.app@gmail.com.</p>
+<h2>10. Alterações</h2>
+<p>Se o app passar a usar contas, sincronização na nuvem ou compras, esta página será atualizada antes da mudança.</p>
 <h2>11. Contato</h2>
-<p>Para questões sobre privacidade:</p>
 <ul>
 <li>Site: <a href="index.html">página do Extratus no site da ES Studio</a></li>
-<li>Email: es.suporte.app@gmail.com</li>
+<li>E-mail: es.suporte.app@gmail.com</li>
 </ul>
-<h2>12. Consentimento</h2>
-<p>Ao utilizar o Extratus, você declara estar ciente e de acordo com esta Política de Privacidade.</p>
-
 </main>
 <footer class="site-foot"><div class="wrap cols">
   <div class="stack" style="gap:10px">
